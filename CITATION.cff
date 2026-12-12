@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these SPECK-128 Boolean circuits, please cite this release."
+title: "SPECK-128 Boolean Circuits: SPECK-128/128 Encryption (25,862 Gates, 3,969 ANDs, AD=161, GD=308), Decryption (25,862 Gates, AD=334), SPECK-128/192, SPECK-128/256 & Single Round"
+version: "1.0.0"
+date-released: "2026-12-12"
+authors:
+  - name: "VerifyHash"
+license: "MIT"
+repository-code: "https://github.com/verifyhash/speck128-boolean-circuits"

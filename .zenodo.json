@@ -1,0 +1,27 @@
+{
+  "title": "SPECK-128 Boolean Circuits: SPECK-128/128 Encryption (25,862 Gates, 3,969 ANDs, AD=161, GD=308), Decryption (25,862 Gates, AD=334), SPECK-128/192, SPECK-128/256 & Single Round",
+  "upload_type": "software",
+  "description": "Twenty verified zero-NOT {AND, XOR, XNOR} straight-line Boolean circuits for the SPECK-128 lightweight ARX block cipher family (SPECK-128/128 Encryption & Decryption, SPECK-128/192 Encryption, SPECK-128/256 Encryption, and pure-{AND,XOR} SPECK-128 Single Round). Highlights: SPECK-128/128 Encryption 25,862 gates (3,969 ANDs, 0 extra gates for all 31 round constants) through compact AD=161 (45,052g, 21,131A \u2014 strictly beating uniform Offset-1 Shifted-Sklansky by -5,262 gates, -2,998 ANDs, and -31 AD) down to AD=161 (GD=320, 5.03 AD/round) and GD=308 (9.625 GD/round); SPECK-128/128 Decryption matching Encryption at exact 25,862 gates (3,969 ANDs) via zero-NOT subtraction a - b = ~(~a + b), scaling down to AD=334 (GD=648) and GD=630; SPECK-128/192 26,682g -> AD=166 (GD=329); SPECK-128/256 27,502g -> AD=170 (exact 5.000 AD/round, GD=339); pure-{AND,XOR} Single Round 442g -> AD=6/GD=13 and GD=12. All 20 circuits have 0 NOT gates, 0 constant-1 wires, and 0 dead gates, verified against all official Beaulieu et al. (ePrint 2013/404) KATs plus 256 bitsliced vectors and negative mutation controls. No claim of proven global gate-count or depth optimality is made.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash Research"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "SPECK",
+    "SPECK-128",
+    "SPECK-128/128",
+    "SPECK-128/192",
+    "SPECK-128/256",
+    "ARX",
+    "lightweight block cipher",
+    "Boolean circuits",
+    "AND-depth",
+    "multiplicative complexity",
+    "MPC",
+    "parallel-prefix adder"
+  ],
+  "version": "1.0.0"
+}
